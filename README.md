@@ -1,4 +1,4 @@
-#About Me:
+# About Me:
 🎓 I’m currently an Undergraduate Student at General Sir John Kotelawala Defence University (KDU), Sri Lanka.<br>🤝I’m looking for help with Data Engineering, Machine Learning,MySQL and AWS architecture.<br>🌱 I’m currently learning AWS, Data Engineering, Python, Machine Learning, and Computer Vision.<br>💬 Ask me about HTML, CSS, JavaScript, Python, SQL, AWS, IoT, and ICT.<br>⚡ Fun fact:I love solving problems with code and continuously learning new technologies.
 
 
