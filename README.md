@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:12100E&height=220&section=header&text=Piyumika%20Dilshani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Engineer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,50:2E86C1,100:12100E&height=230&section=header&text=Piyumika%20Dilshani&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Data%20Engineer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=53&descSize=18" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=Piyumika-Dilshani&label=Profile%20Views&color=0077B5&style=flat" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/Piyumika-Dilshani?label=Followers&style=social" alt="Followers"/>
+
+<br/><br/>
 
 <a href="https://linkedin.com/in/piyumika-dilshani-it" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -14,7 +19,11 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0077B5&center=true&vCenter=true&width=600&lines=Building+data-driven+solutions...;Exploring+AI+%2B+Cloud+Computing...;Turning+data+into+decisions..." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=0077B5&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Building+data-driven+solutions...;Exploring+AI+%2B+Cloud+Computing...;Designing+ETL+pipelines+that+scale...;Turning+raw+data+into+decisions..." alt="Typing SVG" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/customer-service.gif" width="270" alt="coding animation"/>
 
 </div>
 
@@ -168,10 +177,20 @@ AI-based image processing solutions built with:
 
 <br/>
 
+## 🎯 Skill Proficiency
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Piyumika-Dilshani/Piyumika-Dilshani/main/assets/skill-bars.svg" width="70%" alt="animated skill bars"/>
+</p>
+
+> 📁 Add the generated `skill-bars.svg` (attached below) to `assets/skill-bars.svg` in your profile repo — the bars animate on load via SVG SMIL.
+
+<br/>
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Piyumika-Dilshani&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Piyumika-Dilshani&show_icons=true&theme=tokyonight&hide_border=true&icon_color=0077B5" width="48%"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Piyumika-Dilshani&theme=tokyonight&hide_border=true" width="48%"/>
 </p>
 
@@ -179,10 +198,18 @@ AI-based image processing solutions built with:
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Piyumika-Dilshani&theme=tokyo-night&hide_border=true" width="97%"/>
 </p>
 
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Piyumika-Dilshani/Piyumika-Dilshani/output/github-contribution-grid-snake.svg" alt="contribution snake animation" width="97%"/>
+</p>
+
+> ⚙️ This animates your contribution graph as a snake eating your commits. It needs a one-time GitHub Actions setup — see `snake.yml` attached below.
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Piyumika-Dilshani&theme=tokyonight&row=1&margin-w=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Piyumika-Dilshani&theme=tokyonight&row=1&margin-w=15&column=4" alt="trophies (animated on hover/load)"/>
 </p>
 
 <br/>
