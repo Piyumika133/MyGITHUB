@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0077B5,100:111827&height=220&section=header&text=Piyumika%20Dilshani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Engineer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=55&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0077B5,100:111827&height=230&section=header&text=Piyumika%20Dilshani&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Engineer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+
+</div>
 
 # 👋 Hi, I'm Piyumika Dilshani
 
