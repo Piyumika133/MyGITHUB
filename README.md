@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0077B5,100:111827&height=230&section=header&text=Piyumika%20Dilshani&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Engineer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0077B5,100:111827&height=220&section=header&text=Piyumika%20Dilshani&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineering%20%7C%20AI%20%7C%20Cloud&descAlignY=56&descSize=18" width="100%"/>
 
-</div>
+<h2>👋 Hi, I'm Piyumika Dilshani</h2>
 
-# 👋 Hi, I'm Piyumika Dilshani
-
-### Aspiring Data Engineer | AI & Cloud Enthusiast
+<p>
+  <strong>Aspiring Data Engineer • AI & Cloud Enthusiast</strong>
+</p>
 
 <p>
   <a href="https://linkedin.com/in/piyumika-dilshani-it">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:piyumika.dw@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://medium.com/@piyumika.dw">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Piyumika-Dilshani&label=Profile%20Views&color=0A66C2&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Piyumika-Dilshani&label=Profile%20Views&color=0A66C2&style=flat-square"/>
 
 </div>
 
@@ -28,87 +28,126 @@
 
 ## 🚀 About Me
 
-🎓 **BSc (Hons) in Information Technology** undergraduate at **General Sir John Kotelawala Defence University, Sri Lanka**.
+🎓 BSc (Hons) in Information Technology undergraduate at **General Sir John Kotelawala Defence University, Sri Lanka**.
 
-💻 Passionate about **Data Engineering, Artificial Intelligence, Machine Learning, Cloud Computing, and Software Development**.
+💻 Aspiring **Data Engineer** passionate about building reliable data pipelines and data-driven applications.
 
-📊 Interested in transforming **raw data into meaningful insights and intelligent solutions**.
+📊 Interested in **Data Engineering, Data Analytics, Artificial Intelligence, Machine Learning, and Cloud Computing**.
 
-🐍 Currently strengthening my skills in **Python, SQL, Data Analytics, Machine Learning, and Data Engineering**.
+🐍 Currently strengthening my skills in **Python, SQL, ETL, data processing, and machine learning**.
 
-☁️ Exploring **AWS, Cloud Architecture, ETL pipelines, and scalable data systems**.
+☁️ Exploring **AWS, cloud architecture, scalable systems, and modern data technologies**.
 
-⚛️ Curious about **Quantum Computing** and emerging technologies.
+🧠 I enjoy transforming **raw data into meaningful insights and intelligent solutions**.
 
-🚀 I enjoy **learning, building, experimenting, and solving real-world problems with technology**.
-
----
-
-## 🎯 Areas of Interest
-
-<div align="center">
-
-| 📊 Data & Analytics | 🤖 AI & Intelligent Systems |
-|:---:|:---:|
-| Data Engineering | Machine Learning |
-| ETL Pipelines | Artificial Intelligence |
-| Data Analytics | Computer Vision |
-| SQL & Databases | Deep Learning |
-
-| ☁️ Cloud & Systems | 🌐 Development |
-|:---:|:---:|
-| AWS Cloud | Web Applications |
-| Cloud Architecture | Backend Development |
-| Distributed Systems | IoT & Smart Systems |
-
-</div>
+🚀 Always learning, building, experimenting, and solving real-world problems with technology.
 
 ---
 
-## 🛠️ Tech Stack
+## 🎯 What I Do
 
-### 💻 Programming Languages
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Data Engineering
+
+* Data Cleaning & Processing
+* ETL Pipelines
+* Data Modeling
+* SQL & Database Management
+* Data Analytics
+* Scalable Data Systems
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 AI & Machine Learning
+
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* Predictive Analytics
+* Intelligent Applications
+* AI-powered Solutions
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & DevOps
+
+* AWS
+* Cloud Architecture
+* Docker
+* REST APIs
+* Server Deployment
+* Distributed Systems
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🌐 Software Development
+
+* Web Applications
+* Backend Development
+* IoT Applications
+* Database-driven Systems
+* API Development
+* Full-stack Projects
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,cpp,cs,php" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,cs,php" />
 </p>
 
-### 📊 Data & Databases
+### 🗄️ Databases & Data
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
 </p>
 
-**Focus:**
-
-`SQL` • `Advanced SQL` • `Data Modeling` • `ETL` • `Data Pipelines`
+`SQL` • `Advanced SQL` • `Data Modeling` • `ETL` • `Data Pipelines` • `Data Analysis`
 
 ### 🤖 AI & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow" alt="AI and Data Science"/>
+<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow" />
 </p>
 
-`Machine Learning` • `Deep Learning` • `Computer Vision` • `Data Analytics`
+`Machine Learning` • `Deep Learning` • `Computer Vision` • `Predictive Analytics`
 
 ### ☁️ Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker" alt="Cloud and DevOps"/>
+<img src="https://skillicons.dev/icons?i=aws,docker" />
 </p>
 
-`AWS EC2` • `AWS S3` • `AWS Lambda` • `API Gateway` • `IAM`
+`EC2` • `S3` • `Lambda` • `API Gateway` • `IAM` • `Cloud Architecture`
 
-### 🌐 Web Development
+### 🌐 Web & Application Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,django,flutter" alt="Web Development"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,django,flutter" />
 </p>
 
-### 🔧 Tools & Platforms
+### 🔧 Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" alt="Tools and Platforms"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
 </p>
 
 ---
@@ -123,5 +162,59 @@
 <img src="https://img.shields.io/badge/AWS%20Data%20Services-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 <img src="https://img.shields.io/badge/Machine%20Learning-102A43?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Data%20Analytics-2E7D32?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 📌 Featured Interests
+
+```text
+Data Engineering       ████████████████████
+SQL & Databases        ██████████████████
+Cloud Computing        ████████████████
+Artificial Intelligence ███████████████
+Machine Learning       ██████████████
+Data Analytics         █████████████
+```
+
+---
+
+
+## 💡 Interests
+
+`Data Engineering` • `Big Data` • `Cloud Computing` • `Artificial Intelligence`
+
+`Machine Learning` • `Data Analytics` • `Computer Vision` • `Quantum Computing`
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with people who are passionate about **technology, data, AI, and innovation**.
+
+<br/>
+
+<a href="https://linkedin.com/in/piyumika-dilshani-it">
+<img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:piyumika.dw@gmail.com">
+<img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+⭐ <strong>Thanks for visiting my profile!</strong>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:0077B5,100:0A66C2&height=120&section=footer" width="100%"/>
 
 </div>
