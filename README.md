@@ -56,9 +56,7 @@
 * ETL Pipelines
 * Data Modeling
 * SQL & Database Management
-* Data Analytics
-* Scalable Data Systems
-
+* 
 </td>
 
 <td width="50%" valign="top">
@@ -84,8 +82,6 @@
 * Cloud Architecture
 * Docker
 * REST APIs
-* Server Deployment
-* Distributed Systems
 
 </td>
 
@@ -95,7 +91,6 @@
 
 * Web Applications
 * Backend Development
-* IoT Applications
 * Database-driven Systems
 * API Development
 * Full-stack Projects
@@ -120,7 +115,7 @@
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
 </p>
 
-`SQL` • `Advanced SQL` • `Data Modeling` • `ETL` • `Data Pipelines` • `Data Analysis`
+`SQL` • `Advanced SQL` • `Data Modeling` • `ETL` • `Data Pipelines` 
 
 ### 🤖 AI & Data Science
 
@@ -128,7 +123,7 @@
 <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow" />
 </p>
 
-`Machine Learning` • `Deep Learning` • `Computer Vision` • `Predictive Analytics`
+`Machine Learning` • `Deep Learning` • `Computer Vision`
 
 ### ☁️ Cloud & DevOps
 
@@ -136,7 +131,7 @@
 <img src="https://skillicons.dev/icons?i=aws,docker" />
 </p>
 
-`EC2` • `S3` • `Lambda` • `API Gateway` • `IAM` • `Cloud Architecture`
+`EC2` • `API Gateway` • `IAM` 
 
 ### 🌐 Web & Application Development
 
